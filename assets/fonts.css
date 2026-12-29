@@ -1,0 +1,3 @@
+/* 由 tools/fonts.py 產生：只含遊戲裡用到的字。思源宋體（Noto Serif TC），SIL Open Font License 1.1 */
+@font-face { font-family: 'WYC Serif'; src: url('fonts/wyc-serif-600.woff2') format('woff2'); font-weight: 100 750; font-style: normal; font-display: swap; }
+@font-face { font-family: 'WYC Serif'; src: url('fonts/wyc-serif-900.woff2') format('woff2'); font-weight: 751 900; font-style: normal; font-display: swap; }
